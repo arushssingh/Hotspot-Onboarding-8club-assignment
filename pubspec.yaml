@@ -1,0 +1,50 @@
+name: hotspot_onboarding
+description: A Flutter app for hotspot host onboarding questionnaire
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.6.1
+  
+  # API calls
+  dio: ^5.9.0
+  
+  # UI
+  google_fonts: ^6.3.2
+  
+  # Media Recording
+  camera: ^0.11.3
+  record: ^6.1.2
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  audioplayers: ^6.1.0
+  
+  # Audio Visualization
+  flutter_sound: ^9.28.0
+  
+  # Video Player
+  video_player: ^2.10.0
+  
+  # Image Processing
+  image: ^4.5.4
+  
+  # Utils
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
